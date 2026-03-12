@@ -1,5 +1,5 @@
 module.exports = {
-  title: '云帆考试培训系统',
+  title: '云帆考试培训系统-seed-rl-s120测试',
 
   /**
    * @type {boolean} true | false

@@ -272,7 +272,10 @@ export default {
         this.showNext = true
       }
 
-      const answers = this.multiValue
+      let answers = []
+      if (this.multiValue.length > 0) {
+        answers = this.multiValue.concat()
+      }
       if (this.radioValue !== '') {
         answers.push(this.radioValue)
       }
