@@ -54,7 +54,8 @@ public class PaperQuAnswerServiceImpl extends ServiceImpl<PaperQuAnswerMapper, P
         QueryWrapper<PaperQuAnswer> wrapper = new QueryWrapper<>();
         wrapper.lambda()
                 .eq(PaperQuAnswer::getPaperId, paperId)
-                .eq(PaperQuAnswer::getQuId, quId);
+                .eq(PaperQuAnswer::getQuId, quId)
+                .orderByAsc(PaperQuAnswer::getSort);
 
         return this.list(wrapper);
     }
